@@ -1,0 +1,6 @@
+{
+  "name": "Quiz Manager",
+  "description": "Real-time quiz competition manager with admin and presenter views",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
